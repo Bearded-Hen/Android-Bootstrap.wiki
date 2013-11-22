@@ -21,7 +21,7 @@ If you have any questions, issues, or just want to let us know where you're usin
 
 #Installation
 
-download the AndroidBootstrap library, import the library into your Android workspace, for more detailed instructions please [read this guide](wiki/Font-Awesome-Text)!
+download the AndroidBootstrap library, import the library into your Android workspace, for more detailed instructions please [read this guide](wiki/Installation-Guide)!
 
 _**WARNING: YOU MUST ALSO INCLUDE THE fontawesome-webfont.ttf FILE INTO YOUR OWN PROJECTS ASSETS FOLDER**_
 
