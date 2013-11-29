@@ -28,7 +28,7 @@ The above code inserts a default button with a heart icon to the left. The follo
 
 `android:textSize="12sp"` Text size must always be in sp!
 
-You can also edit the button programmatically!
+##You can also edit the button programmatically!
 
 `button.setText("title");` changes the text displayed
 
