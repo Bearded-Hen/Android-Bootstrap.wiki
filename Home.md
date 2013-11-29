@@ -9,10 +9,10 @@ If you have any questions, issues, or just want to let us know where you're usin
 * Disabled buttons
 * Various sized buttons (large to extra small)
 * Just text buttons
-* Left, right, left and right, or just icon button
+* Left, right, left and right, or just icon buttons
 * Font Awesome text as per Font Awesome v4
 * Animations to Font Awesome Text items
-* EditText backgrounds
+* new! Bootstrap EditText (including states such as success, danger, and default)
 
 #Coming Soon...
 * Bootstrap Button text alignment 
@@ -37,3 +37,5 @@ xmlns:fontawesometext="http://schemas.android.com/apk/res-auto"
 [Bootstrap Button guide](wiki/Bootstrap-Button)
 
 [Font Awesome Text guide](wiki/Font-Awesome-Text)
+
+[Bootstrap Edit Text guide](wiki/Bootstrap-Edit-Text)
