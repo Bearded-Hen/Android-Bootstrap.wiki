@@ -22,7 +22,7 @@ The above code inserts a rounded bootstrap edit text with the state set to be su
 
 * and all the other variables for a typical edit text!
 
-You can also change the Bootstrap Edit Text programmatically!
+##You can also change the Bootstrap Edit Text programmatically!
 
 `txtItem.setEnabled(false);` change whether the edit text is enabled or disabled!
 
