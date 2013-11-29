@@ -2,6 +2,14 @@ Welcome to the Android-Bootstrap wiki!
 
 If you have any questions, issues, or just want to let us know where you're using Android Bootstrap tweet us at [@BeardedHen](https://twitter.com/beardedhen) or email danielle@de-velopment.com 
 
+#Quick Guides
+
+[Bootstrap Button guide](wiki/Bootstrap-Button)
+
+[Font Awesome Text guide](wiki/Font-Awesome-Text)
+
+[Bootstrap Edit Text guide](wiki/Bootstrap-Edit-Text)
+
 #Features
 * Uses min SDK 7 which is Android 2.1 (Tested on a device running Android 2.2)
 * Bootstrap buttons as per Bootstrap v3
@@ -32,10 +40,3 @@ xmlns:bootstrapbutton="http://schemas.android.com/apk/res-auto"
 xmlns:fontawesometext="http://schemas.android.com/apk/res-auto"
 ```
 
-#How to use
-
-[Bootstrap Button guide](wiki/Bootstrap-Button)
-
-[Font Awesome Text guide](wiki/Font-Awesome-Text)
-
-[Bootstrap Edit Text guide](wiki/Bootstrap-Edit-Text)
