@@ -1,6 +1,6 @@
 Welcome to the Android-Bootstrap wiki!
 
-If you have any questions, issues, or just want to let us know where you're using Android Bootstrap tweet us at [@BeardedHen](https://twitter.com/beardedhen) or email danielle@de-velopment.com 
+If you have any questions, issues, or just want to let us know where you're using Android Bootstrap tweet us at [@BeardedHen](https://twitter.com/beardedhen) or email support@beardedhen.com 
 
 #Quick Guides
 
