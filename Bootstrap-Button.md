@@ -12,7 +12,7 @@
 />
 ```
 
-The above code inserts a default button with a heart icon to the left. The following attributes can be added to any BootstrapButton
+The above code inserts a default button with a android icon to the right. The following attributes can be added to any BootstrapButton
 
 `bootstrapbutton:bb_type="default"` The type of button as per the [Bootstrap CSS Buttons](http://getbootstrap.com/css/#buttons)
 
