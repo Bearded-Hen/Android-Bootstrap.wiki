@@ -10,6 +10,8 @@ If you have any questions, issues, or just want to let us know where you're usin
 
 [Bootstrap Edit Text guide](wiki/Bootstrap-Edit-Text)
 
+[Bootstrap Thumbnail guide](wiki/Bootstrap-Thumbnail)
+
 #Features
 * Uses min SDK 7 which is Android 2.1 (Tested on a device running Android 2.2)
 * Bootstrap buttons as per Bootstrap v3
