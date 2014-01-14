@@ -15,7 +15,7 @@ The above code creates a square thumbnail with an image on the inside.
 
 Examples:
 
-![alt text](https://raw.github.com/theDazzler/Android-Bootstrap/docs/images/thumbnail_square.png "circle thumbnail")
+![alt text](https://raw.github.com/Bearded-Hen/Android-Bootstrap/master/images/thumbnail_square.png "circle thumbnail")
 
 
 The following attributes can be added to any BootstrapThumbnail:
