@@ -50,7 +50,7 @@ The following attributes can be added to any BootstrapThumbnail:
 ```
  The above code creates an x-large circle thumbnail with an image inside. Below is an example. The grey background will not be generated, it's just the background of the screenshot
 
-![alt text](https://raw.github.com/theDazzler/Android-Bootstrap/docs/images/circle_thumbnail_solo.png "circle thumbnail")
+![alt text](https://raw.github.com/Bearded-Hen/Android-Bootstrap/master/images/circle_thumbnail_solo.png "circle thumbnail")
 
 The following attributes can be added to a BootstrapCircleThumbnail:
 
@@ -62,4 +62,4 @@ The following attributes can be added to a BootstrapCircleThumbnail:
 
 Example of a minimal circle thumbnail below:
 
-![alt text](https://raw.github.com/theDazzler/Android-Bootstrap/docs/images/circle_thumbnail_minimal_solo.png "circle thumbnail")
+![alt text](https://raw.github.com/Bearded-Hen/Android-Bootstrap/master/images/circle_thumbnail_minimal_solo.png "circle thumbnail")
