@@ -28,6 +28,8 @@ The above code inserts a default button with a android icon to the right. The fo
 
 `android:textSize="12sp"` Text size must always be in sp!
 
+The button height (padding between text and button top/bottom) is not editable appart by using bb_size which also impact the text size. See [this question](http://stackoverflow.com/questions/23565346/androidbootstrap-button-height/23565347) for a workaround.
+
 ##You can also edit the button programmatically!
 
 `button.setText("title");` changes the text displayed
