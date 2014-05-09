@@ -14,7 +14,13 @@ Please follow these instructions to install the Android Bootstrap library:
 12. Bottom half of the window is for including libraries - click Add - and select AndroidBootstrap
 13. Should like the image below:
 14. Click Ok
-15. You can now either follow the BootstrapButton guide or FontAwesomeText guide to start adding AndroidBootstrap items in your layouts :)
+16. In your main project: Copy fontawesome-webfont.ttf from AndroidBootstraptest/assets to your main project assets folder.
+17. In your main project: Edit your top layout file's top element (e.g. ScrollView) andd add these two properties:
 
-![alt text](https://raw.github.com/Bearded-Hen/Android-Bootstrap/master/images/android_bootstrap_installation.png "intalation image")
+`xmlns:bootstrapbutton="http://schemas.android.com/apk/res-auto"`<br>
+`xmlns:fontawesometext="http://schemas.android.com/apk/res-auto"`
+
+You can now either follow the BootstrapButton guide or FontAwesomeText guide to start adding AndroidBootstrap items in your layouts :)
+
+![alt text](https://raw.github.com/Bearded-Hen/Android-Bootstrap/master/images/android_bootstrap_installation.png "installation image")
 
