@@ -24,11 +24,6 @@ If you have any questions, issues, or just want to let us know where you're usin
 * Animations to Font Awesome Text items
 * new! Bootstrap EditText (including states such as success, danger, and default)
 
-#Coming Soon...
-* Bootstrap Button text alignment 
-* tabs
-* working with the action bar
-
 #Installation
 
 download the AndroidBootstrap library, import the library into your Android workspace, for more detailed instructions please [read this guide](wiki/Installation-Guide)!
