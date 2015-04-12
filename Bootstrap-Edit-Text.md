@@ -1,5 +1,11 @@
 # Getting Started
 
+
+Add the bootstrap namespace to the root view of your layout:
+```xml
+xmlns:bootstrap="http://schemas.android.com/apk/res-auto"
+```
+
 ```xml
 <!-- rounded edit text -->
 <com.beardedhen.androidbootstrap.BootstrapEditText
@@ -8,9 +14,9 @@
             android:layout_height="wrap_content"
             android:layout_margin="10dp"
             android:hint="rounded" 
-            bootstrapbutton:be_roundedCorners="true"
+            bootstrap:be_roundedCorners="true"
             android:gravity="center"
-            bootstrapbutton:be_state="success"
+            bootstrap:be_state="success"
 />
 ```
 
