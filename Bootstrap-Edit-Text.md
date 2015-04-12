@@ -1,11 +1,6 @@
 # Getting Started
 
 
-Add the bootstrap namespace to the root view of your layout:
-```xml
-xmlns:bootstrap="http://schemas.android.com/apk/res-auto"
-```
-
 ```xml
 <!-- rounded edit text -->
 <com.beardedhen.androidbootstrap.BootstrapEditText
@@ -14,12 +9,11 @@ xmlns:bootstrap="http://schemas.android.com/apk/res-auto"
             android:layout_height="wrap_content"
             android:layout_margin="10dp"
             android:hint="rounded" 
-            bootstrap:be_roundedCorners="true"
+            bootstrapbutton:be_roundedCorners="true"
             android:gravity="center"
-            bootstrap:be_state="success"
+            bootstrapbutton:be_state="success"
 />
 ```
-
 The above code inserts a rounded bootstrap edit text with the state set to be succesfull. The following attributes can be added:
 
 `bootstrapbutton:be_state="success"` The state of the Bootstrap Edit Text e.g. warning, danger, success. Leave blank for default state.
