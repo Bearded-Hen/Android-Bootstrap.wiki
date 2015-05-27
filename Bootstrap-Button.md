@@ -40,4 +40,4 @@ The button height (padding between text and button top/bottom) is not editable a
 
 `button.setBootstrapType("success");` changes the type of bootstrap button
 
-`button.setBootstrapButtonEnabled("false");` change whether the button is enabled or disabled!
+`button.setBootstrapButtonEnabled(false);` change whether the button is enabled or disabled!
