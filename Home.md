@@ -29,6 +29,8 @@ Quick Start
 
 #Quick Guides
 
+_**Work in progress, these pages refer to an old version of the library and may not be accurate. Checkout the sample code if you are unsure.**_
+
 [Bootstrap Button guide](wiki/Bootstrap-Button)
 
 [Font Awesome Text guide](wiki/Font-Awesome-Text)
