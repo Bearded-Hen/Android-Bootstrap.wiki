@@ -1,43 +1,29 @@
-# Getting Started
+###BootstrapButton
+See the [Sample Code](https://github.com/Bearded-Hen/Android-Bootstrap/blob/master/sample/src/main/java/com/fractalwrench/androidbootstrap/sample/BootstrapButtonExample.java).
 
-```xml
-<!-- basic button -->
+This button supports Glyph icons, and is colored using Bootstrap Brands. Appearance is controlled by various attributes, which are shown in XML below:
+
+   ```xml
 <com.beardedhen.androidbootstrap.BootstrapButton
     android:layout_width="wrap_content"
     android:layout_height="wrap_content"
-    android:layout_margin="10dp"
-    android:text="Success"
-    bootstrap:bb_icon_right="fa-android"
-    bootstrap:bb_type="success"
-/>
+    android:text="BootstrapButton"
+    app:bootstrapBrand="success"
+    app:bootstrapSize="lg"
+    app:buttonMode="regular"
+    app:showOutline="false"
+    app:roundedCorners="true"
+    />
 ```
 
-The above code inserts a default button with a android icon to the right. The following attributes can be added to any BootstrapButton
+The view's appearance can also be controlled via setters.
 
-`bootstrap:bb_type="default"` The type of button as per the [Bootstrap CSS Buttons](http://getbootstrap.com/css/#buttons)
+   ```java
+BootstrapButton button = new BootstrapButton(context);
+button.setBootstrapBrand(DefaultBootstrapBrand.REGULAR);
+button.setRounded(true);
+button.setShowOutline(false);
+button.setFontAwesomeIcon(FontAwesome.FA_ANDROID);
+```
 
-`bootstrap:bb_icon_left="fa-heart"` the icon to the left of the text, as per the [Font Awesome Cheat Sheet](http://fortawesome.github.io/Font-Awesome/cheatsheet/) 
-
-`bootstrap:bb_icon_right="fa-trophy"` the icon to the right of the text, as per the [Font Awesome Cheat Sheet](http://fortawesome.github.io/Font-Awesome/cheatsheet/)
-
-`bootstrap:bb_roundedCorners="true"` whether the button should have rounded corners, the defaults is false
-
-`android:enabled="false"` disabled buttons appear more opaque, the default is true (buttons are enabled)
-
-`bootstrap:bb_size="large"` Size of the button e.g. large, default, small, xsmall
-
-`android:textSize="12sp"` Text size must always be in sp!
-
-The button height (padding between text and button top/bottom) is not editable apart by using bb_size which also impact the text size. See [this question](http://stackoverflow.com/questions/23565346/androidbootstrap-button-height/23565347) for a workaround.
-
-##You can also edit the button programmatically!
-
-`button.setText("title");` changes the text displayed
-
-`button.setLeftIcon("fa-star");` changes the left icon
-
-`button.setRightIcon("fa-heart");` changes the right icon
-
-`button.setBootstrapType("success");` changes the type of bootstrap button
-
-`button.setBootstrapButtonEnabled(false);` change whether the button is enabled or disabled!
+<img src="https://raw.github.com/Bearded-Hen/Android-Bootstrap/master/images/bootstrap_button.png" width="450" alt="BootstrapButton">
