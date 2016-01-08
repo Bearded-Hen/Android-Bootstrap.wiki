@@ -26,6 +26,20 @@ Quick Start
 **You should then checkout the library and investigate the sample code, which provides examples for most functionality.**
  The sample app is also available on [Google Play](https://play.google.com/store/apps/details?id=com.fractalwrench.androidbootstrap.sample).
 
+Custom Themes
+=============
+The color of most views can be changed using the BootstrapBrand interface. Several default values such as Success, Warning, and Danger, are provided. You can also create your own by implementing your own class, as below:
+ 
+ ```java
+    BootstrapButton button = BootstrapButton(context);
+    button.setBootstrapBrand(new AwesomeTheme());
+
+    static class AwesomeTheme implements BootstrapBrand {
+        // TODO implement methods here
+    }
+
+ ```
+
 Contact
 =======
 If you have any questions, issues, or just want to let us know where you're using Android Bootstrap, tweet us at [@BeardedHen](https://twitter.com/beardedhen) or email support@beardedhen.com 
