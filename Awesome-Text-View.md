@@ -1,4 +1,4 @@
-###AwesomeTextView
+### AwesomeTextView
 See the [Sample Code](https://github.com/Bearded-Hen/Android-Bootstrap/blob/master/sample/src/main/java/com/fractalwrench/androidbootstrap/sample/AwesomeTextViewExample.java).
 
 This custom TextView displays glyph icons, with FontAwesome and Typicon fonts supported by default.
